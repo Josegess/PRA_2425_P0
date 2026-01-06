@@ -10,10 +10,10 @@ BrazoRobotico::BrazoRobotico(double x, double y, double z){
 
 }
 
-double BrazoRobotico::getx(){return x;}
-double BrazoRobotico::gety(){return y;}
-double BrazoRobotico::getz(){return z;}
-bool BrazoRobotico::getsujetar(){return sujetar;}
+double BrazoRobotico::getx() const {return x;}
+double BrazoRobotico::gety() const {return y;}
+double BrazoRobotico::getz() const {return z;}
+bool BrazoRobotico::getsujetar() const {return sujetar;}
 
 void BrazoRobotico::Coger(){
 	if(!sujetar){
@@ -27,10 +27,10 @@ void BrazoRobotico::Soltar(){
 	} else{throw invalid_argument("El Brazo no esta sujetando nada");}
 }
 
-void BrazoRobotico::Mover(double nx, double y, double z){
-	   this->x = x;
-           this->y = y;
-           this->z = z;
+void BrazoRobotico::Mover(double nx, double ny, double nz){
+	   x = nx;
+           y = ny;
+           z = nz;
 
 	
 	cout << "El brazo se ha movido a " << x << " x, " << y << " y, " <<
